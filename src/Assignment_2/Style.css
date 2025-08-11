@@ -1,0 +1,28 @@
+
+#welcome{
+    -fx-font-size:15pt;
+    
+}
+
+
+.root{
+    -fx-background-color: rgb(92, 145, 99);
+   
+}
+
+.label_style{
+    -fx-font-weight: bold;
+    -fx-font-size:8pt;
+}
+
+.buttons{
+    -fx-background-color:rgb(200,0,100);
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+    -fx-padding:8pt;
+}
+#error{
+    -fx-text-fill:white;
+    -fx-background-color:red;
+    -fx-font-weight:900;
+}
